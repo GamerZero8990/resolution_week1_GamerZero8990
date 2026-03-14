@@ -1,0 +1,9 @@
+LICENSE
+README.md
+pyproject.toml
+src/resolution_week1_GamerZero8990/__init__.py
+src/resolution_week1_GamerZero8990/main.py
+src/resolution_week1_GamerZero8990.egg-info/PKG-INFO
+src/resolution_week1_GamerZero8990.egg-info/SOURCES.txt
+src/resolution_week1_GamerZero8990.egg-info/dependency_links.txt
+src/resolution_week1_GamerZero8990.egg-info/top_level.txt
